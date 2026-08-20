@@ -1,0 +1,2421 @@
+[
+  {
+    "rule_id": "AUTH-001",
+    "rule_name": "Brute Force Attack",
+    "timestamp": "2026-08-11T14:02:30+00:00",
+    "username": "admin_corp",
+    "source_ip": "198.51.100.5",
+    "event_count": 6,
+    "affected_accounts": 1,
+    "evidence": [
+      "6 consecutive failed logins for user 'admin_corp' within 10 minutes.",
+      "Involved IP address(es): 198.51.100.5",
+      "Window start: 2026-08-11T14:00:00+00:00, end: 2026-08-11T14:02:30+00:00"
+    ],
+    "related_event_ids": [
+      "EVT-451cdad0",
+      "EVT-9e210005",
+      "EVT-d707a717",
+      "EVT-6bfce177",
+      "EVT-e2b575df",
+      "EVT-61286d78"
+    ],
+    "alert_id": "ALERT-0001",
+    "status": "NEW",
+    "risk_score": 65,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-001: 65"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-001",
+    "rule_name": "Brute Force Attack",
+    "timestamp": "2026-08-10T22:02:20+00:00",
+    "username": "user_005",
+    "source_ip": "198.51.100.50",
+    "event_count": 8,
+    "affected_accounts": 1,
+    "evidence": [
+      "8 consecutive failed logins for user 'user_005' within 10 minutes.",
+      "Involved IP address(es): 198.51.100.50",
+      "Window start: 2026-08-10T22:00:00+00:00, end: 2026-08-10T22:02:20+00:00"
+    ],
+    "related_event_ids": [
+      "EVT-f95defe8",
+      "EVT-52d8a137",
+      "EVT-ee238b4c",
+      "EVT-93ff3923",
+      "EVT-557e187f",
+      "EVT-2e157d8e",
+      "EVT-57ef28c0",
+      "EVT-d0320836"
+    ],
+    "alert_id": "ALERT-0002",
+    "status": "NEW",
+    "risk_score": 65,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-001: 65"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-002",
+    "rule_name": "Password Spraying",
+    "timestamp": "2026-08-11T06:01:45+00:00",
+    "username": null,
+    "source_ip": "203.0.113.88",
+    "event_count": 8,
+    "affected_accounts": 8,
+    "evidence": [
+      "8 failed login attempts originating from IP 203.0.113.88.",
+      "8 distinct targeted accounts: user_010, user_011, user_012, user_013, user_014....",
+      "Activity occurred within a 10-minute window."
+    ],
+    "related_event_ids": [
+      "EVT-4af8dae4",
+      "EVT-f176948a",
+      "EVT-a5f79ebc",
+      "EVT-c2f60fd9",
+      "EVT-b7b15cbf",
+      "EVT-946327c8",
+      "EVT-7a9d85cd",
+      "EVT-b7944066"
+    ],
+    "alert_id": "ALERT-0003",
+    "status": "NEW",
+    "risk_score": 90,
+    "severity": "CRITICAL",
+    "risk_factors": [
+      "Base score for rule AUTH-002: 75",
+      "High number of targeted accounts (8): +15"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-003",
+    "rule_name": "Successful Login After Repeated Failures",
+    "timestamp": "2026-08-11T14:02:55+00:00",
+    "username": "admin_corp",
+    "source_ip": "192.0.2.20",
+    "event_count": 7,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'admin_corp' successfully logged in from 192.0.2.20 after 6 prior failed attempts.",
+      "Failures occurred within 15 minutes prior to success.",
+      "Successful login event ID: EVT-51961874"
+    ],
+    "related_event_ids": [
+      "EVT-451cdad0",
+      "EVT-9e210005",
+      "EVT-d707a717",
+      "EVT-6bfce177",
+      "EVT-e2b575df",
+      "EVT-61286d78",
+      "EVT-51961874"
+    ],
+    "alert_id": "ALERT-0004",
+    "status": "NEW",
+    "risk_score": 85,
+    "severity": "CRITICAL",
+    "risk_factors": [
+      "Base score for rule AUTH-003: 85"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-003",
+    "rule_name": "Successful Login After Repeated Failures",
+    "timestamp": "2026-08-11T14:03:20+00:00",
+    "username": "admin_corp",
+    "source_ip": "198.51.100.5",
+    "event_count": 7,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'admin_corp' successfully logged in from 198.51.100.5 after 6 prior failed attempts.",
+      "Failures occurred within 15 minutes prior to success.",
+      "Successful login event ID: EVT-636aa239"
+    ],
+    "related_event_ids": [
+      "EVT-451cdad0",
+      "EVT-9e210005",
+      "EVT-d707a717",
+      "EVT-6bfce177",
+      "EVT-e2b575df",
+      "EVT-61286d78",
+      "EVT-636aa239"
+    ],
+    "alert_id": "ALERT-0005",
+    "status": "NEW",
+    "risk_score": 85,
+    "severity": "CRITICAL",
+    "risk_factors": [
+      "Base score for rule AUTH-003: 85"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T16:43:48+00:00",
+    "username": "admin_corp",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'admin_corp' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 30.4 minutes.",
+      "Calculated travel speed (939.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-5cfa8009",
+      "EVT-d510dc4e"
+    ],
+    "alert_id": "ALERT-0006",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T14:03:20+00:00",
+    "username": "admin_corp",
+    "source_ip": "198.51.100.5",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'admin_corp' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from London, United Kingdom (198.51.100.5).",
+      "Distance: 5234.3 km, Time elapsed: 0.4 minutes.",
+      "Calculated travel speed (753740.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-51961874",
+      "EVT-636aa239"
+    ],
+    "alert_id": "ALERT-0007",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T09:55:12+00:00",
+    "username": "analyst_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_001' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 20.4 minutes.",
+      "Calculated travel speed (1399.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-ac4cc0d3",
+      "EVT-49ed69dc"
+    ],
+    "alert_id": "ALERT-0008",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T00:15:00+00:00",
+    "username": "analyst_001",
+    "source_ip": "203.0.113.199",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Frankfurt, Germany (203.0.113.199).",
+      "Distance: 4871.7 km, Time elapsed: 15.0 minutes.",
+      "Calculated travel speed (19487.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-3efa1967",
+      "EVT-8cb46145"
+    ],
+    "alert_id": "ALERT-0009",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T02:03:24+00:00",
+    "username": "analyst_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_001' logged in from Frankfurt, Germany (203.0.113.199) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 4564.4 km, Time elapsed: 108.4 minutes.",
+      "Calculated travel speed (2526.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-8cb46145",
+      "EVT-8043d5d0"
+    ],
+    "alert_id": "ALERT-0010",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T05:16:16+00:00",
+    "username": "analyst_001",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_001' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 8.9 minutes.",
+      "Calculated travel speed (3204.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-c7840ca9",
+      "EVT-8a2ca36f"
+    ],
+    "alert_id": "ALERT-0011",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T04:25:21+00:00",
+    "username": "analyst_003",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_003' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 0.7 minutes.",
+      "Calculated travel speed (46176.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-cb08ab1e",
+      "EVT-95b8efbb"
+    ],
+    "alert_id": "ALERT-0012",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T09:48:38+00:00",
+    "username": "analyst_003",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'analyst_003' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 19.8 minutes.",
+      "Calculated travel speed (1361.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d0ad68fd",
+      "EVT-2f3b3ce7"
+    ],
+    "alert_id": "ALERT-0013",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T07:17:01+00:00",
+    "username": "customer_001",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'customer_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 4.7 minutes.",
+      "Calculated travel speed (5785.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-fd707ba0",
+      "EVT-07df11c2"
+    ],
+    "alert_id": "ALERT-0014",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T06:51:04+00:00",
+    "username": "customer_001",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'customer_001' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 20.5 minutes.",
+      "Calculated travel speed (1540.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-b97b984f",
+      "EVT-b6a1f771"
+    ],
+    "alert_id": "ALERT-0015",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T11:15:00+00:00",
+    "username": "customer_001",
+    "source_ip": "203.0.113.88",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'customer_001' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Singapore, Singapore (203.0.113.88).",
+      "Distance: 10744.7 km, Time elapsed: 8.7 minutes.",
+      "Calculated travel speed (74101.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-26354f82",
+      "EVT-cec42313"
+    ],
+    "alert_id": "ALERT-0016",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T14:17:38+00:00",
+    "username": "customer_001",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'customer_001' logged in from Singapore, Singapore (203.0.113.88) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 10744.7 km, Time elapsed: 182.6 minutes.",
+      "Calculated travel speed (3529.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-cec42313",
+      "EVT-e23db31f"
+    ],
+    "alert_id": "ALERT-0017",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T02:53:00+00:00",
+    "username": "customer_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'customer_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 23.0 minutes.",
+      "Calculated travel speed (1369.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d249e092",
+      "EVT-ccf384bb"
+    ],
+    "alert_id": "ALERT-0018",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T16:50:32+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 14.1 minutes.",
+      "Calculated travel speed (2027.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-f683f442",
+      "EVT-f95343e4"
+    ],
+    "alert_id": "ALERT-0019",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T16:50:39+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 0.1 minutes.",
+      "Calculated travel speed (230600.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-f95343e4",
+      "EVT-45c070ef"
+    ],
+    "alert_id": "ALERT-0020",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T16:31:22+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 33.5 minutes.",
+      "Calculated travel speed (942.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1a983506",
+      "EVT-7dffbce4"
+    ],
+    "alert_id": "ALERT-0021",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T20:07:37+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 32.9 minutes.",
+      "Calculated travel speed (960.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d8f7aaa7",
+      "EVT-6cb1742c"
+    ],
+    "alert_id": "ALERT-0022",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T12:56:40+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 29.1 minutes.",
+      "Calculated travel speed (1083.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-17e34131",
+      "EVT-fc84ee66"
+    ],
+    "alert_id": "ALERT-0023",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T13:04:19+00:00",
+    "username": "user_001",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_001' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 7.7 minutes.",
+      "Calculated travel speed (3728.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-fc84ee66",
+      "EVT-b5c9ab0b"
+    ],
+    "alert_id": "ALERT-0024",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T05:12:32+00:00",
+    "username": "user_002",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_002' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 3.5 minutes.",
+      "Calculated travel speed (8972.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-ef42c3ac",
+      "EVT-0475990f"
+    ],
+    "alert_id": "ALERT-0025",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T04:38:25+00:00",
+    "username": "user_002",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_002' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 4.3 minutes.",
+      "Calculated travel speed (7338.1 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-055937fc",
+      "EVT-ab5e1529"
+    ],
+    "alert_id": "ALERT-0026",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T13:55:29+00:00",
+    "username": "user_002",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_002' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 4.2 minutes.",
+      "Calculated travel speed (7512.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-9e36739e",
+      "EVT-95fd9186"
+    ],
+    "alert_id": "ALERT-0027",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T09:41:16+00:00",
+    "username": "user_003",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_003' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 6.0 minutes.",
+      "Calculated travel speed (5244.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-c93e9536",
+      "EVT-8493cd8a"
+    ],
+    "alert_id": "ALERT-0028",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T17:07:10+00:00",
+    "username": "user_003",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_003' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 15.5 minutes.",
+      "Calculated travel speed (2042.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-712eb076",
+      "EVT-a130fbf7"
+    ],
+    "alert_id": "ALERT-0029",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T19:04:45+00:00",
+    "username": "user_003",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_003' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 21.5 minutes.",
+      "Calculated travel speed (1465.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-b1cac148",
+      "EVT-e23f1c22"
+    ],
+    "alert_id": "ALERT-0030",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T21:38:36+00:00",
+    "username": "user_003",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_003' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 13.3 minutes.",
+      "Calculated travel speed (2015.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-7a59f5cc",
+      "EVT-860e762f"
+    ],
+    "alert_id": "ALERT-0031",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T14:17:52+00:00",
+    "username": "user_003",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_003' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 1.4 minutes.",
+      "Calculated travel speed (22538.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-45065573",
+      "EVT-72fa0e12"
+    ],
+    "alert_id": "ALERT-0032",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T17:47:51+00:00",
+    "username": "user_004",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_004' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 25.7 minutes.",
+      "Calculated travel speed (1109.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-b83db105",
+      "EVT-2a18769e"
+    ],
+    "alert_id": "ALERT-0033",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T22:42:54+00:00",
+    "username": "user_004",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_004' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 33.9 minutes.",
+      "Calculated travel speed (931.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-23e8fc0e",
+      "EVT-e684a152"
+    ],
+    "alert_id": "ALERT-0034",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T07:06:26+00:00",
+    "username": "user_004",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_004' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 18.2 minutes.",
+      "Calculated travel speed (1564.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d39f9bc7",
+      "EVT-f31fc2a8"
+    ],
+    "alert_id": "ALERT-0035",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T14:34:05+00:00",
+    "username": "user_005",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_005' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 24.2 minutes.",
+      "Calculated travel speed (1113.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-ac5c4709",
+      "EVT-ba49c608"
+    ],
+    "alert_id": "ALERT-0036",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T14:29:41+00:00",
+    "username": "user_005",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_005' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 19.0 minutes.",
+      "Calculated travel speed (1665.1 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-edea003d",
+      "EVT-8b876935"
+    ],
+    "alert_id": "ALERT-0037",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T22:40:35+00:00",
+    "username": "user_005",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_005' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 29.5 minutes.",
+      "Calculated travel speed (1069.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-0d73bf50",
+      "EVT-0f8e7e45"
+    ],
+    "alert_id": "ALERT-0038",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T12:49:11+00:00",
+    "username": "user_007",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_007' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 17.1 minutes.",
+      "Calculated travel speed (1664.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1d9910d9",
+      "EVT-e46aeb5d"
+    ],
+    "alert_id": "ALERT-0039",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T22:04:22+00:00",
+    "username": "user_008",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_008' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 4.3 minutes.",
+      "Calculated travel speed (7253.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d4a606b6",
+      "EVT-266c22a4"
+    ],
+    "alert_id": "ALERT-0040",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T00:03:47+00:00",
+    "username": "user_009",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_009' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 5.1 minutes.",
+      "Calculated travel speed (6187.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-539f7b37",
+      "EVT-ba75c9c9"
+    ],
+    "alert_id": "ALERT-0041",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T15:38:41+00:00",
+    "username": "user_009",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_009' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 6.8 minutes.",
+      "Calculated travel speed (4194.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-d49d2e64",
+      "EVT-8eb13f22"
+    ],
+    "alert_id": "ALERT-0042",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T00:42:25+00:00",
+    "username": "user_010",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_010' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 25.3 minutes.",
+      "Calculated travel speed (1062.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-2e4d56d8",
+      "EVT-0662edf8"
+    ],
+    "alert_id": "ALERT-0043",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T04:41:09+00:00",
+    "username": "user_010",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_010' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 7.8 minutes.",
+      "Calculated travel speed (3648.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-5ce62994",
+      "EVT-3bdcfc33"
+    ],
+    "alert_id": "ALERT-0044",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T11:18:46+00:00",
+    "username": "user_011",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_011' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 8.1 minutes.",
+      "Calculated travel speed (3535.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-47202fc9",
+      "EVT-8bcfa3b1"
+    ],
+    "alert_id": "ALERT-0045",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T11:20:57+00:00",
+    "username": "user_011",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_011' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 2.2 minutes.",
+      "Calculated travel speed (14452.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-8bcfa3b1",
+      "EVT-ac759aa9"
+    ],
+    "alert_id": "ALERT-0046",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T00:56:35+00:00",
+    "username": "user_011",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_011' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 19.5 minutes.",
+      "Calculated travel speed (1463.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1394ec4a",
+      "EVT-2e97e089"
+    ],
+    "alert_id": "ALERT-0047",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T12:41:23+00:00",
+    "username": "user_011",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_011' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 8.7 minutes.",
+      "Calculated travel speed (3290.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-6975b51b",
+      "EVT-455058c3"
+    ],
+    "alert_id": "ALERT-0048",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T12:21:10+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 23.0 minutes.",
+      "Calculated travel speed (1168.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-e81f39b7",
+      "EVT-073fe305"
+    ],
+    "alert_id": "ALERT-0049",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T03:08:16+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 5.5 minutes.",
+      "Calculated travel speed (4906.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-c91507a4",
+      "EVT-89c36fc9"
+    ],
+    "alert_id": "ALERT-0050",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T22:33:08+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 26.0 minutes.",
+      "Calculated travel speed (1035.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-daca4923",
+      "EVT-f0c0e99e"
+    ],
+    "alert_id": "ALERT-0051",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T21:10:30+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 24.1 minutes.",
+      "Calculated travel speed (1117.1 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1aaeb113",
+      "EVT-2b1f1923"
+    ],
+    "alert_id": "ALERT-0052",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T21:42:46+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 1.6 minutes.",
+      "Calculated travel speed (16991.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-5ce7b746",
+      "EVT-e15d7ffb"
+    ],
+    "alert_id": "ALERT-0053",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T03:58:37+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 1.1 minutes.",
+      "Calculated travel speed (27841.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-0a818726",
+      "EVT-02350e48"
+    ],
+    "alert_id": "ALERT-0054",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T04:23:20+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 24.7 minutes.",
+      "Calculated travel speed (1276.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-02350e48",
+      "EVT-7fefd620"
+    ],
+    "alert_id": "ALERT-0055",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T04:49:48+00:00",
+    "username": "user_012",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_012' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 26.5 minutes.",
+      "Calculated travel speed (1016.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-7fefd620",
+      "EVT-38f83edc"
+    ],
+    "alert_id": "ALERT-0056",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T00:44:59+00:00",
+    "username": "user_013",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_013' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 4.7 minutes.",
+      "Calculated travel speed (5744.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-3703bad4",
+      "EVT-ae92248b"
+    ],
+    "alert_id": "ALERT-0057",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T11:37:02+00:00",
+    "username": "user_013",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_013' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 22.5 minutes.",
+      "Calculated travel speed (1269.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-70960e61",
+      "EVT-5828b8a0"
+    ],
+    "alert_id": "ALERT-0058",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T16:46:27+00:00",
+    "username": "user_013",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_013' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 17.6 minutes.",
+      "Calculated travel speed (1796.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-cb49d1c0",
+      "EVT-41f9ed62"
+    ],
+    "alert_id": "ALERT-0059",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T01:21:23+00:00",
+    "username": "user_013",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_013' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 27.1 minutes.",
+      "Calculated travel speed (1165.1 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-a129e2de",
+      "EVT-2ec44637"
+    ],
+    "alert_id": "ALERT-0060",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T00:26:20+00:00",
+    "username": "user_014",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_014' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 13.5 minutes.",
+      "Calculated travel speed (2337.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-83da345e",
+      "EVT-6a813a81"
+    ],
+    "alert_id": "ALERT-0061",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T16:01:23+00:00",
+    "username": "user_014",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_014' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 15.2 minutes.",
+      "Calculated travel speed (1872.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-debb5357",
+      "EVT-84cebbcf"
+    ],
+    "alert_id": "ALERT-0062",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T17:03:23+00:00",
+    "username": "user_015",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_015' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 12.3 minutes.",
+      "Calculated travel speed (2325.1 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-00e1e1b3",
+      "EVT-f1b99aea"
+    ],
+    "alert_id": "ALERT-0063",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T00:11:55+00:00",
+    "username": "user_015",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_015' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 20.3 minutes.",
+      "Calculated travel speed (1555.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-ea2cb244",
+      "EVT-666d9e16"
+    ],
+    "alert_id": "ALERT-0064",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T00:38:24+00:00",
+    "username": "user_015",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_015' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 26.5 minutes.",
+      "Calculated travel speed (1191.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-666d9e16",
+      "EVT-ed03cc4d"
+    ],
+    "alert_id": "ALERT-0065",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T10:05:24+00:00",
+    "username": "user_016",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_016' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 18.1 minutes.",
+      "Calculated travel speed (1744.9 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-6a71eb54",
+      "EVT-41810c9d"
+    ],
+    "alert_id": "ALERT-0066",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T21:22:28+00:00",
+    "username": "user_016",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_016' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 22.9 minutes.",
+      "Calculated travel speed (1247.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1de45c02",
+      "EVT-b0a385c3"
+    ],
+    "alert_id": "ALERT-0067",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T22:57:37+00:00",
+    "username": "user_017",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_017' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 1.1 minutes.",
+      "Calculated travel speed (24457.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-41e017ed",
+      "EVT-68fc8303"
+    ],
+    "alert_id": "ALERT-0068",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T12:52:09+00:00",
+    "username": "user_017",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_017' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 0.9 minutes.",
+      "Calculated travel speed (34422.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-f9301af0",
+      "EVT-1860d24b"
+    ],
+    "alert_id": "ALERT-0069",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T13:20:05+00:00",
+    "username": "user_017",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_017' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 27.9 minutes.",
+      "Calculated travel speed (1021.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-1860d24b",
+      "EVT-5aa30cc4"
+    ],
+    "alert_id": "ALERT-0070",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T22:38:15+00:00",
+    "username": "user_017",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_017' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 28.6 minutes.",
+      "Calculated travel speed (942.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-4434fc16",
+      "EVT-3568ccbe"
+    ],
+    "alert_id": "ALERT-0071",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T19:51:59+00:00",
+    "username": "user_017",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_017' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 16.3 minutes.",
+      "Calculated travel speed (1749.8 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-71b8bde8",
+      "EVT-70592d18"
+    ],
+    "alert_id": "ALERT-0072",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T00:42:44+00:00",
+    "username": "user_018",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_018' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 9.2 minutes.",
+      "Calculated travel speed (3094.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-a51a7cb6",
+      "EVT-8375cad9"
+    ],
+    "alert_id": "ALERT-0073",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T11:37:45+00:00",
+    "username": "user_019",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_019' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 12.3 minutes.",
+      "Calculated travel speed (2184.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-a4b5afa1",
+      "EVT-aeba50c1"
+    ],
+    "alert_id": "ALERT-0074",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T09:29:38+00:00",
+    "username": "user_019",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_019' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 6.0 minutes.",
+      "Calculated travel speed (4714.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-78dacb00",
+      "EVT-db965ffc"
+    ],
+    "alert_id": "ALERT-0075",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T01:22:39+00:00",
+    "username": "user_019",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_019' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 5.7 minutes.",
+      "Calculated travel speed (5568.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-2c00e53a",
+      "EVT-7a2b2ce0"
+    ],
+    "alert_id": "ALERT-0076",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T02:21:13+00:00",
+    "username": "user_019",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_019' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 4.8 minutes.",
+      "Calculated travel speed (5962.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-b07c8a6a",
+      "EVT-10f05aa9"
+    ],
+    "alert_id": "ALERT-0077",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T02:28:13+00:00",
+    "username": "user_019",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_019' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 7.0 minutes.",
+      "Calculated travel speed (4507.7 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-10f05aa9",
+      "EVT-b3a2e5bd"
+    ],
+    "alert_id": "ALERT-0078",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T17:39:05+00:00",
+    "username": "user_020",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_020' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 15.7 minutes.",
+      "Calculated travel speed (1818.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-93c61bfa",
+      "EVT-c049cc08"
+    ],
+    "alert_id": "ALERT-0079",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T14:29:11+00:00",
+    "username": "user_020",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_020' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 1.9 minutes.",
+      "Calculated travel speed (14412.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-63bc4c0f",
+      "EVT-0767ff94"
+    ],
+    "alert_id": "ALERT-0080",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T14:55:52+00:00",
+    "username": "user_020",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_020' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 26.7 minutes.",
+      "Calculated travel speed (1008.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-0767ff94",
+      "EVT-528ea551"
+    ],
+    "alert_id": "ALERT-0081",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T04:20:24+00:00",
+    "username": "user_020",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_020' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 31.2 minutes.",
+      "Calculated travel speed (914.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-499b3fe8",
+      "EVT-102b92d0"
+    ],
+    "alert_id": "ALERT-0082",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T09:15:07+00:00",
+    "username": "user_022",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_022' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 4.5 minutes.",
+      "Calculated travel speed (6338.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-e40df9a6",
+      "EVT-3dc5f437"
+    ],
+    "alert_id": "ALERT-0083",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T19:15:17+00:00",
+    "username": "user_022",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_022' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 475.4 km, Time elapsed: 18.6 minutes.",
+      "Calculated travel speed (1532.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-dc231692",
+      "EVT-25e920f8"
+    ],
+    "alert_id": "ALERT-0084",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T17:51:46+00:00",
+    "username": "user_023",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_023' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 525.9 km, Time elapsed: 5.9 minutes.",
+      "Calculated travel speed (5363.3 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-dc451d10",
+      "EVT-25bd29f0"
+    ],
+    "alert_id": "ALERT-0085",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T12:51:54+00:00",
+    "username": "user_023",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_023' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 448.4 km, Time elapsed: 8.4 minutes.",
+      "Calculated travel speed (3215.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-077eef68",
+      "EVT-df38bebd"
+    ],
+    "alert_id": "ALERT-0086",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T22:41:59+00:00",
+    "username": "user_023",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_023' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 15.3 minutes.",
+      "Calculated travel speed (1756.5 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-799d144c",
+      "EVT-4bdbd190"
+    ],
+    "alert_id": "ALERT-0087",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-10T10:43:17+00:00",
+    "username": "user_024",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_024' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 2.1 minutes.",
+      "Calculated travel speed (12513.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-7341e37d",
+      "EVT-41fd10b7"
+    ],
+    "alert_id": "ALERT-0088",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T00:20:05+00:00",
+    "username": "user_024",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_024' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 21.4 minutes.",
+      "Calculated travel speed (1472.2 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-9d3e84e4",
+      "EVT-54fe1f90"
+    ],
+    "alert_id": "ALERT-0089",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-11T04:35:45+00:00",
+    "username": "user_024",
+    "source_ip": "192.0.2.15",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_024' logged in from Port Harcourt, Nigeria (192.0.2.20) and subsequently from Abuja, Nigeria (192.0.2.15).",
+      "Distance: 475.4 km, Time elapsed: 27.7 minutes.",
+      "Calculated travel speed (1029.6 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-da0c6729",
+      "EVT-330b1385"
+    ],
+    "alert_id": "ALERT-0090",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-12T04:49:57+00:00",
+    "username": "user_024",
+    "source_ip": "192.0.2.20",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_024' logged in from Lagos, Nigeria (192.0.2.10) and subsequently from Port Harcourt, Nigeria (192.0.2.20).",
+      "Distance: 448.4 km, Time elapsed: 26.4 minutes.",
+      "Calculated travel speed (1018.4 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-37d6125f",
+      "EVT-7a743400"
+    ],
+    "alert_id": "ALERT-0091",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  },
+  {
+    "rule_id": "AUTH-004",
+    "rule_name": "Impossible-Travel Indicator",
+    "timestamp": "2026-08-13T06:57:54+00:00",
+    "username": "user_024",
+    "source_ip": "192.0.2.10",
+    "event_count": 2,
+    "affected_accounts": 1,
+    "evidence": [
+      "User 'user_024' logged in from Abuja, Nigeria (192.0.2.15) and subsequently from Lagos, Nigeria (192.0.2.10).",
+      "Distance: 525.9 km, Time elapsed: 1.5 minutes.",
+      "Calculated travel speed (21514.0 km/h) exceeds maximum speed threshold (900.0 km/h)."
+    ],
+    "related_event_ids": [
+      "EVT-e525ddca",
+      "EVT-68ea8f6f"
+    ],
+    "alert_id": "ALERT-0092",
+    "status": "NEW",
+    "risk_score": 70,
+    "severity": "HIGH",
+    "risk_factors": [
+      "Base score for rule AUTH-004: 70"
+    ],
+    "recommended_next_step": "Escalate to L2 SOC Analyst for immediate triage"
+  }
+]
